@@ -1,0 +1,6 @@
+Moderator: How do you decide which findings are most important?
+Participant: I compare how many people mentioned the issue, but sometimes one quote is so severe that it still matters.
+Participant: Our designer and PM want different levels of detail, so handoff is confusing.
+Moderator: What would improve the process?
+Participant: A template would be helpful. It should show codes, themes, strong quotes, and whether the evidence is positive or negative.
+Participant: I am concerned about privacy because transcripts can include names and customer details.

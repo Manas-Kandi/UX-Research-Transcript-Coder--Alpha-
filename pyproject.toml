@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transcript-coder-ide"
+version = "0.1.0"
+description = "IDE-native UX research transcript normalization, line-by-line coding, thematic analysis, and visualization toolkit."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Transcript Coder IDE" }]
+dependencies = [
+  "matplotlib>=3.8,<4",
+  "pandas>=2.1,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9",
+]
+
+[project.scripts]
+transcript-coder = "transcript_coder.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

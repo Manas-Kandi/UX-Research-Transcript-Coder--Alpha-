@@ -1,0 +1,7 @@
+Moderator: Tell me about the last time you synthesized interview notes.
+Participant: I usually paste notes into a spreadsheet first, then I try to group similar comments together. It is slow and I worry I am missing patterns.
+Moderator: What makes that difficult?
+Participant: The hard part is that every participant uses different words for the same issue. I need a clearer way to see repeated pain points across sessions.
+Moderator: What works well today?
+Participant: I like when tools keep the original quote visible because stakeholders trust findings more when they can see evidence.
+Participant: I wish the tool could create charts automatically so I can share a quick readout with my team.
